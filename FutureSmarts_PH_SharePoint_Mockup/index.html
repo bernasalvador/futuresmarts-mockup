@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureSmarts PH SharePoint Mock-up</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <aside class="side-nav" aria-label="FutureSmarts navigation">
+      <div class="brand-lockup">
+        <div class="lion-mark">ING</div>
+        <div>
+          <p class="eyebrow">ING Hubs Philippines</p>
+          <h1>FutureSmarts</h1>
+        </div>
+      </div>
+      <nav>
+        <a class="nav-link active" href="#home">🏠 Home</a>
+        <a class="nav-link" href="#progress">📊 My Progress</a>
+        <a class="nav-link" href="#learn">🎓 Learn</a>
+        <a class="nav-link" href="#events">📅 Events</a>
+        <a class="nav-link" href="#play">🎮 Play & Earn</a>
+        <a class="nav-link" href="#community">👥 Community</a>
+        <a class="nav-link" href="#about">ℹ️ About</a>
+      </nav>
+      <div class="side-card">
+        <p class="eyebrow">16-hour target</p>
+        <strong>Own your journey.</strong>
+        <span>Track, choose, learn, and earn recognition.</span>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <section class="announcement-carousel" aria-label="Announcements">
+        <button class="carousel-control" id="prevAnnounce" aria-label="Previous announcement">‹</button>
+        <div class="announcement-slide" id="announcementSlide">
+          <span class="pill">Spotlight Day</span>
+          <strong>Data Fluency Spotlight opens this week</strong>
+          <p>Earn hours through talks, activities, and quick challenges.</p>
+        </div>
+        <button class="carousel-control" id="nextAnnounce" aria-label="Next announcement">›</button>
+      </section>
+
+      <section class="hero-grid">
+        <article class="hero-card glass-card">
+          <div class="hero-copy">
+            <p class="eyebrow">Local activation hub</p>
+            <h2>What you're doing now is <span>FutureSmarts.</span></h2>
+            <p>Turn everyday work into capability-building moments. Watch bite-sized prompts, choose an event, play a challenge, and track your 16-hour target.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#events">Find an event</a>
+              <a class="button secondary" href="#learn">Meet the 9</a>
+            </div>
+          </div>
+          <div class="video-preview" role="img" aria-label="Temporary video placeholder showing FutureSmarts teaser">
+            <div class="play-button">▶</div>
+            <div class="video-caption">30-sec capability teaser</div>
+          </div>
+        </article>
+
+        <article class="progress-widget glass-card" id="progress">
+          <div class="widget-header">
+            <p class="eyebrow">Your progress</p>
+            <span class="status-badge">On track</span>
+          </div>
+          <div class="progress-number"><span id="hoursCompleted">8.5</span><small>/ 16 hrs</small></div>
+          <div class="progress-bar" aria-label="Progress toward 16-hour target">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <p class="percentage"><span id="percentageText">53%</span> completed</p>
+          <ul class="mini-stats">
+            <li><span>🎥</span><strong>3</strong> sessions</li>
+            <li><span>📚</span><strong>2</strong> courses</li>
+            <li><span>🎮</span><strong>1</strong> challenge</li>
+          </ul>
+          <a class="button primary full" href="#recommendations">Continue learning</a>
+        </article>
+      </section>
+
+      <section class="quick-actions section-card">
+        <div class="section-heading">
+          <p class="eyebrow">Choose your next action</p>
+          <h2>What do you want to do next?</h2>
+        </div>
+        <div class="action-grid">
+          <a class="action-card" href="#events"><span>🎥</span><strong>Spotlight Days</strong><small>Join live or onsite sessions</small></a>
+          <a class="action-card" href="#learn"><span>📚</span><strong>Courses</strong><small>Open Workday learning paths</small></a>
+          <a class="action-card" href="#play"><span>🎮</span><strong>Play Game</strong><small>Knowledge check + badge</small></a>
+          <a class="action-card" href="#bites"><span>🧠</span><strong>Quick Bites</strong><small>2-minute examples</small></a>
+        </div>
+      </section>
+
+      <section class="section-card" id="learn">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Explore FutureSmarts</p>
+            <h2>No boring definitions. Click a tile to see it in action.</h2>
+          </div>
+          <span class="hint">Tip: click cards to change the preview</span>
+        </div>
+        <div class="capability-layout">
+          <div class="capability-grid" id="capabilityGrid"></div>
+          <article class="capability-preview" id="capabilityPreview">
+            <div class="preview-icon">📊</div>
+            <p class="eyebrow">Data Fluency</p>
+            <h3>Turning raw data into insights.</h3>
+            <p>That's Data Fluency. That's FutureSmarts.</p>
+            <div class="temp-image data-visual"></div>
+            <a class="button secondary" href="#events">See related events</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-card" id="events">
+        <div class="section-heading split">
+          <div>
+            <p class="eyebrow">Recommended events</p>
+            <h2>Pick sessions that help you complete your 16 hours.</h2>
+          </div>
+          <div class="filter-group" aria-label="Event filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="online">Online</button>
+            <button class="filter" data-filter="onsite">Onsite</button>
+          </div>
+        </div>
+        <div class="event-grid" id="eventGrid"></div>
+      </section>
+
+      <section class="section-card game-zone" id="play">
+        <div class="game-copy">
+          <p class="eyebrow">Play & earn</p>
+          <h2>FutureSmarts Challenge</h2>
+          <p>Temporary embedded Storyline placeholder. Replace this with your Workday/Storyline embed when ready.</p>
+          <div class="badge-row">
+            <span>🏅 Data Pro</span>
+            <span>🏅 Change Driver</span>
+            <span>🏅 AI Explorer</span>
+          </div>
+        </div>
+        <div class="storyline-frame">
+          <div class="storyline-topbar"><span></span><span></span><span></span></div>
+          <div class="storyline-body">
+            <div class="question-icon">?</div>
+            <strong>Which FutureSmarts capability is this?</strong>
+            <p>“Checking numbers before sending.”</p>
+            <button class="button primary">Start challenge</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="two-column" id="community">
+        <article class="section-card">
+          <p class="eyebrow">Ask an expert</p>
+          <h2>Capability ambassadors</h2>
+          <div class="ambassador-list" id="ambassadorList"></div>
+        </article>
+        <article class="section-card faq-card">
+          <p class="eyebrow">Need help?</p>
+          <h2>FAQ + Contact</h2>
+          <details open>
+            <summary>What counts toward the 16-hour target?</summary>
+            <p>Use this area for local rules and links to official guidance.</p>
+          </details>
+          <details>
+            <summary>How do I register for events?</summary>
+            <p>Add your sign-up links, Workday links, or event calendar instructions here.</p>
+          </details>
+          <details>
+            <summary>Where do I ask questions?</summary>
+            <p><a href="mailto:futuresmartsPH@ing.com">Email FutureSmarts PH mailbox</a> or contact an ambassador.</p>
+          </details>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
